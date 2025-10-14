@@ -1,0 +1,13 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "/home/pierre/Documents/Privé/ProjetJeuRPG/lib/junit-4.jar"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true,
+    "files.exclude": {
+        "**/*.rpyc": true,
+        "**/*.rpa": true,
+        "**/*.rpymc": true,
+        "**/cache/": true
+    }
+}

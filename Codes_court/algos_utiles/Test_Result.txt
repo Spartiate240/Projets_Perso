@@ -1,0 +1,4 @@
+Starting point segment is left entry of the table.
+
+Here the fastest way 2->3 is 2->1->3 (total: 3)
+			  whereas 2->3 has a total of 4
